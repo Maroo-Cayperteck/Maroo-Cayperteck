@@ -1,0 +1,35 @@
+name: Generate contribution snake
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "23 3 * * *"
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/snake.yml"
+permissions:
+  contents: write
+concurrency:
+  group: contribution-snake
+  cancel-in-progress: false
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Generate snake from my GitHub contributions
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: Maroo-Cayperteck
+          outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=#a020f0
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#bb65ff
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Publish generated images
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: output
+          publish_dir: ./dist
+          commit_message: Update contribution snake
