@@ -32,8 +32,6 @@
 
 <h2 align="center">🏆 Certifications</h2>
 
-<p align="center"><sub>Profile simulation · Certification badges and lab statistics are illustrative.</sub></p>
-
 <p align="center">
   <img src="./assets/certifications/ewptx.png" alt="eWAPTX" width="100" height="100"/>
   <img src="./assets/certifications/ecthp.png" alt="eCTHP" width="100" height="100"/>
@@ -47,6 +45,7 @@
   <a href="https://www.linkedin.com/in/omar-ahmed-mohamed-63a679380/"><img src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn"></a>
   <a href="https://www.instagram.com/maroo0__0/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram"></a>
   <a href="https://github.com/Maroo-Cayperteck"><img src="https://img.shields.io/badge/GitHub-12100E?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub"></a>
+  <a href="https://discord.com/channels/@me"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Discord"></a>
   <a href="mailto:fraa26960@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email"></a>
 </p>
 
